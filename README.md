@@ -1,6 +1,8 @@
 # Portfólio · Iago Koch
 
-Site em português (com alternância para inglês): minimalismo escuro, off-white e prata na tipografia, **azul glacial** como cor de assinatura (só nos mascotes, no foco, no caret do terminal, na miniatura ativa e no brilho dos tablets) e pixel art apenas como detalhe, nos bichinhos. Tem uma página inicial (hero com bichinhos que dá para arrastar e arremessar, projetos em acordeão com tablet 3D, sobre, stack, atividade do GitHub e contato com terminal interativo) e uma página para cada projeto.
+[Portfólio pessoal](https://iagokoch.dev/) com uma API em Java 21 e Spring Boot para receber contatos. O backend grava a mensagem no PostgreSQL antes de disparar os avisos por e-mail e Telegram em segundo plano. Assim, o visitante recebe a confirmação sem esperar pelos envios, e uma falha em um canal deixa o contato salvo e o outro canal disponível.
+
+Veja o fluxo, as falhas tratadas e os limites em [Notificações de contato](#notificações-de-contato).
 
 ## Stack
 
@@ -117,5 +119,7 @@ Como o site usa rotas de verdade, o servidor precisa devolver `index.html` para 
 - [ ] Opcional: adicionar uma imagem `og:image` e a URL canônica no `index.html` quando o domínio estiver definido.
 
 ## Design
+
+Site em português (com alternância para inglês): minimalismo escuro, off-white e prata na tipografia, **azul glacial** como cor de assinatura (só nos mascotes, no foco, no caret do terminal, na miniatura ativa e no brilho dos tablets) e pixel art apenas como detalhe, nos bichinhos. Tem uma página inicial (hero com bichinhos que dá para arrastar e arremessar, projetos em acordeão com tablet 3D, sobre, stack, atividade do GitHub e contato com terminal interativo) e uma página para cada projeto.
 
 O design de referência (alta fidelidade) é o handoff `design_handoff_portfolio_v5`, fora deste repositório. Ele é uma referência de aparência e comportamento; onde conflitar com a arquitetura real, vale o código.
